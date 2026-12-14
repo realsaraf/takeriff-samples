@@ -1,0 +1,78 @@
+{
+ "format": "takeriff-samples",
+ "version": 1,
+ "samples": [
+  {
+   "id": "holud-orna",
+   "name": "Holud Orna, Lalbagh",
+   "creation_mode": "Story",
+   "creation_subtype": "Short film",
+   "aspect_ratio": "16:9",
+   "seconds": 60,
+   "description": "A finished Bangla street-dance music video in old Dhaka, with every chat that shaped its cast, place and scenes.",
+   "cover": {
+    "path": "covers/holud-orna.jpg",
+    "sha256": "9d140a784595ba53f0d5b890ecf561edab7d93fa9cf18088aa911733de9671b1"
+   },
+   "archive": {
+    "url": "https://github.com/realsaraf/takeriff-samples/releases/download/v1/holud-orna.trs",
+    "bytes": 212529729,
+    "sha256": "c9337e6b48de104d66717e5b31ebb421b34dbedc3d886acbd197a797396cdfc9"
+   }
+  },
+  {
+   "id": "teri-taraf",
+   "name": "Teri Taraf",
+   "creation_mode": "Story",
+   "creation_subtype": "Short film",
+   "aspect_ratio": "16:9",
+   "seconds": 60,
+   "description": "A finished Hindi romantic song video in a rain-lit Jaipur palace courtyard, cut to its soundtrack.",
+   "cover": {
+    "path": "covers/teri-taraf.jpg",
+    "sha256": "0e8136b75f4ca0b39cdf8411feaec691c99c8b7316cb9dc563d439d6e3ccf26b"
+   },
+   "archive": {
+    "url": "https://github.com/realsaraf/takeriff-samples/releases/download/v1/teri-taraf.trs",
+    "bytes": 252032823,
+    "sha256": "230da06461a096bbf60f95eb5506016dd85afdef9e8b153bf75951325ddc3b7d"
+   }
+  },
+  {
+   "id": "buddhi-kaka",
+   "name": "Buddhi Kaka's Money Machine",
+   "creation_mode": "Animation",
+   "creation_subtype": "Cartoon episode",
+   "aspect_ratio": "16:9",
+   "seconds": 59,
+   "description": "A finished Bangla cartoon episode: a bazaar money machine, five characters and a shingara chase.",
+   "cover": {
+    "path": "covers/buddhi-kaka.jpg",
+    "sha256": "3e26cebaff4c7a3284516d0e8f54d63a8a82ab6a3f63256c2aa551e565af9d56"
+   },
+   "archive": {
+    "url": "https://github.com/realsaraf/takeriff-samples/releases/download/v1/buddhi-kaka.trs",
+    "bytes": 149108194,
+    "sha256": "60ee13e75b6c18c2d91c599460c42c29d9fb6caa24185cdc8269831ef4f9a262"
+   }
+  },
+  {
+   "id": "the-lantern-handoff",
+   "name": "The Lantern Handoff",
+   "creation_mode": "Story",
+   "creation_subtype": "Short film",
+   "aspect_ratio": "16:9",
+   "seconds": 20,
+   "description": "A finished 20-second film: a grandfather passes his brass lantern to his granddaughter on a rainy bridge.",
+   "cover": {
+    "path": "covers/the-lantern-handoff.jpg",
+    "sha256": "656a57454cb53ea278f0d0621cad7ae33790695d765a499e30dcd54e84fde419"
+   },
+   "archive": {
+    "url": "https://github.com/realsaraf/takeriff-samples/releases/download/v1/the-lantern-handoff.trs",
+    "bytes": 34426796,
+    "sha256": "8df078e880f2bdbe520779d973e237e5b89a474958bfeb554f483211b2697788"
+   }
+  }
+ ]
+}
